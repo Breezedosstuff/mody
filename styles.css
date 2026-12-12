@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: #fff;
+  font-family: sans-serif;
+}
+
+.welcome {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(
+    to right,
+    #00a2e8 0,
+    #00a2e8 40%,
+    #fff 40%,
+    #fff 100%
+  );
+}
+
+.logo {
+  position: absolute;
+  left: 1.3%;
+  top: 4.5%;
+  width: min(31vw, 195px);
+  height: auto;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.make-button {
+  position: absolute;
+  left: 0;
+  top: 51%;
+  width: min(35vw, 220px);
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transform: translateY(-50%);
+  border: 8px solid #000;
+  border-radius: 50%;
+  background: #00f542;
+  color: #fff;
+  font-size: 30px;
+  text-decoration: none;
+}
+
+.make-button:hover {
+  background: #00e63e;
+}
+
+.hammer {
+  width: 54px;
+  height: 54px;
+  fill: none;
+  stroke: #000;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
